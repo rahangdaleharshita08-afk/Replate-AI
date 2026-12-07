@@ -1,0 +1,434 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8faf7;
+  color: #20352b;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.navbar h2 {
+  color: #21834b;
+  font-size: 26px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #34483b;
+  font-weight: 600;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+.nav-links button,
+.primary-btn {
+  background: #21834b;
+  color: white;
+  padding: 13px 23px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 90px 10%;
+  min-height: 450px;
+  background: #eaf5ec;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tag {
+  color: #21834b;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-content>p:not(.tag) {
+  color: #65766a;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.hero-image {
+  font-size: 150px;
+  background: white;
+  border-radius: 50%;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 45px 10%;
+  text-align: center;
+  background: white;
+}
+
+.stats h2 {
+  color: #21834b;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.stats p {
+  color: #65766a;
+}
+
+.about {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.about>p {
+  color: #65766a;
+  margin-bottom: 35px;
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #0000000c;
+}
+
+.feature-card h3 {
+  margin-bottom: 15px;
+  color: #21834b;
+}
+
+.feature-card p {
+  color: #65766a;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .feature-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.hero-visual {
+  position: relative;
+  width: 400px;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.food-circle {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #b9e8c4, #e0f5df);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 50px #21834b25;
+}
+
+.food-circle span {
+  font-size: 145px;
+}
+
+.floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 15px 18px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #00000015;
+  z-index: 2;
+}
+
+.floating-card span {
+  font-size: 30px;
+}
+
+.floating-card strong,
+.floating-card small {
+  display: block;
+}
+
+.floating-card small {
+  color: #78877d;
+  margin-top: 5px;
+}
+
+.card-one {
+  top: 35px;
+  right: -10px;
+}
+
+.card-two {
+  bottom: 30px;
+  left: -25px;
+}
+
+.decor {
+  position: absolute;
+  color: #21834b;
+  font-size: 38px;
+}
+
+.decor-one {
+  top: 5px;
+  left: 40px;
+}
+
+.decor-two {
+  bottom: 15px;
+  right: 25px;
+}
+
+@media (max-width: 768px) {
+  .hero-visual {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .card-one {
+    right: 0;
+  }
+
+  .card-two {
+    left: 0;
+  }
+}
+
+
+.food-section {
+  padding: 75px 10%;
+  text-align: center;
+}
+
+.section-tag {
+  color: #21834b;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.food-section h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  color: #65766a;
+  margin-bottom: 35px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 5px 25px #00000010;
+  transition: transform 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-7px);
+}
+
+.food-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.food-info {
+  padding: 22px;
+}
+
+.food-info h3 {
+  margin-bottom: 10px;
+}
+
+.food-info p {
+  color: #65766a;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.food-info span {
+  color: #21834b;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Login Popup Overlay */
+.login-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Login Box */
+.login-box {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.login-box h2 {
+  color: #21834b;
+  margin-bottom: 12px;
+}
+
+.login-box p {
+  color: #65766a;
+  margin-bottom: 22px;
+}
+
+/* Login Form */
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dfd7;
+  border-radius: 9px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background: white;
+  color: #333;
+}
+
+.login-box .primary-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #21834b;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  color: #333;
+}
+
+.register-text {
+  margin
