@@ -1,0 +1,23 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+.env.local
+backend/.env
+
+# Node
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
+

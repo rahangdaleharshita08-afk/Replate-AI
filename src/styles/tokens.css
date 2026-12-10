@@ -1,0 +1,15 @@
+:root {
+  --color-forest: #14532D;
+  --color-forest-hover: #104224;
+  --color-emerald: #10B981;
+  --color-emerald-dark: #059669;
+  --color-sage: #DCE8D8;
+  --color-sage-soft: #F4F8F2;
+  --color-cream: #FAF9F4;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-border-warm: #E7E2D2;
+  --color-text-primary: #18181B;
+  --color-text-secondary: #52525B;
+  --color-text-muted: #71717A;
+}
