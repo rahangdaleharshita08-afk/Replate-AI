@@ -5,9 +5,10 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 
-COPY index.html tsconfig.json tsconfig.node.json vite.config.ts tailwind.config.ts postcss.config.js ./
+COPY index.html tsconfig.json tsconfig.node.json vite.config.ts tailwind.config.ts postcss.config.js playwright.config.ts ./
 COPY .env.production ./
 COPY src ./src
+COPY tests ./tests
 
 RUN npm run build
 

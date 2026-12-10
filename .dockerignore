@@ -8,6 +8,5 @@ __pycache__
 .env.local
 backend/.env
 .git
-tests
 playwright-report
 test-results
